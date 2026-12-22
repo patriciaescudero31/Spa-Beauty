@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8" />
+
+    <!-- Hace que la web se adapte al ancho de cada dispositivo -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Spa & Beauty</title>
+
+    <!-- Tipografía utilizada en el diseño -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Conectamos el CSS que generará Sass -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- =========================
+         CABECERA Y NAVEGACIÓN
+    ========================== -->
+    <header class="header">
+      <nav class="navbar container">
+        <!-- Logotipo -->
+        <a href="#" class="logo"> Glow<span>Queen</span> </a>
+
+        <!-- Menú principal -->
+        <ul class="nav-menu">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Facilities</a></li>
+          <li><a href="#">More</a></li>
+        </ul>
+
+        <!-- Botones de acción a la derecha -->
+        <div class="nav-actions">
+          <!-- Iconos -->
+          <div class="nav-icons">
+            <a href="#" class="icon-link" aria-label="Buscar">
+              <img src="img/Search.svg" alt="" />
+            </a>
+            <a href="#" class="icon-link" aria-label="Carrito de compras">
+              <img src="img/ShoppingBag.svg" alt="" />
+            </a>
+          </div>
+
+          <!-- Acceso -->
+          <a href="#" class="nav-button">Sign In</a>
+          <a href="#" class="nav-button2">Sign Up</a>
+        </div>
+
+        <!-- Botón de menú móvil -->
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- =========================
+         CONTENIDO PRINCIPAL
+    ========================== -->
+    <main>
+      <!-- SECCIÓN HERO -->
+      <section class="hero">
+        <div class="hero-container container">
+          <!-- Columna izquierda: textos y botones -->
+          <div class="hero-content">
+            <h1>Bring back the beauty and glow of your skin</h1>
+
+            <p class="hero-description">
+              We provide you various treatments from head to toe using the best
+              product, advanced technology, and affordable price
+            </p>
+
+            <!-- Botones principales -->
+            <div class="hero-buttons">
+              <a href="#" class="btn btn-primary"> Book Now </a>
+
+              <a href="#" class="btn btn-secondary">
+                <span class="play-icon">▶</span>
+                Watch Video
+              </a>
+            </div>
+          </div>
+
+          <!-- Columna derecha: imagen principal -->
+          <div class="hero-image">
+            <div class="image-decoration"></div>
+
+            <img
+              class="hero-model"
+              src="img/beauty-woman-skin-care-beautiful-female-hand-touch-8B5MWG9 1.png"
+              alt="Imagen de mujer con piel cuidada"
+            />
+            <img
+              class="fondo-imagen"
+              src="img/flor.svg"
+              alt=""
+              aria-hidden="true"
+            />
+
+            <!-- Testimonio situado sobre la imagen -->
+            <div class="testimonial testimonial-top">
+              <img src="img/comillas.svg" alt="Icono de comillas" />
+
+              <p>
+                I have a regular schedule to take treatment from GlowQueen, they
+                gave me the best service and treatment ever to maintain the
+                beauty and health of my skin
+              </p>
+
+              <h4>Sophia Princeton</h4>
+            </div>
+
+            <!-- Segundo testimonio -->
+            <div class="testimonial testimonial-bottom">
+              <img src="img/comillas.svg" alt="Icono de comillas" />
+
+              <p>
+                For the past few years, I've had a hard time finding the right
+                place for skin care to deal with my complicated skin condition,
+                thank God I found GlowQueen to treat my skin
+              </p>
+
+              <h4>Tamara Jules</h4>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+             SECCIÓN DE ESTADÍSTICAS
+        ========================== -->
+      <section class="statistics container">
+        <div class="statistics-card">
+          <!-- Primera estadística -->
+          <article class="stat-item">
+            <img src="img/icon1.svg" alt="Icono 1" />
+
+            <h2>15+</h2>
+
+            <p>Special Treatment</p>
+          </article>
+
+          <!-- Segunda estadística -->
+          <article class="stat-item">
+            <img src="img/icon2.svg" alt="Icono 2" />
+
+            <h2>25+</h2>
+
+            <p>Professional Therapist</p>
+          </article>
+
+          <!-- Tercera estadística -->
+          <article class="stat-item">
+            <img src="img/icon3.svg" alt="Icono 3" />
+
+            <h2>100%</h2>
+
+            <p>Herbal Cream Formula</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
