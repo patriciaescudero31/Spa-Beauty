@@ -2,6 +2,7 @@
 
 Landing page responsive para **GlowQueen**, un centro de estética y bienestar, construida con **HTML5**, **SCSS (Sass)**, **JavaScript** y **Vite**.
 
+
 ## Características
 
 - Diseño fiel con fondo dividido (tono cálido `#faf8f5` y verde menta `#a9d6cb`).
